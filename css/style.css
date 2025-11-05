@@ -1,0 +1,201 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1c1c1d 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+header {
+    background: #2d3748;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 40px;
+    gap: 30px;
+    border-radius: 10px 10px 0 0;
+    box-shadow: 0 4px 6px #0000001a;
+}
+i:hover{
+    
+    color: black;
+    transition: all 0.3s ease;
+}
+header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #667eea;
+    object-fit: cover;
+}
+
+header div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#prenom {
+    font-size: 3rem;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+#nom {
+    font-size: 3rem;
+    font-weight: 700;
+    text-transform: capitalize;
+    letter-spacing: 2px;
+    color: #667eea;
+}
+
+section {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    background: white;
+    border-radius: 0 0 10px 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px #00000033;
+}
+
+.adresse {
+    background: #f7fafc;
+    padding: 40px 30px;
+    border-right: 3px solid #667eea;
+}
+
+.titre {
+    color: #2d3748;
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.underline {
+    width: 80px;
+    height: 3px;
+    background: #667eea;
+    margin-bottom: 20px;
+}
+
+.contact,
+.competences,
+.langages,
+.interetes {
+    margin-bottom: 35px;
+}
+
+.adresse ul li {
+    padding: 10px 0;
+    color: #4a5568;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.adresse ul li i {
+    color: #667eea;
+    font-size: 1.1rem;
+    width: 20px;
+}
+
+.profiles {
+    padding: 40px;
+    background: white;
+}
+
+.profile,
+.experience,
+.fomation {
+    margin-bottom: 35px;
+}
+
+.profiles h1 {
+    color: #2d3748;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.profiles .underline {
+    width: 60px;
+    height: 3px;
+    background: #667eea;
+    margin-bottom: 20px;
+}
+
+.profile p {
+    color: #4a5568;
+    line-height: 1.8;
+    font-size: 1rem;
+    text-align: justify;
+}
+
+.experience h3,
+.fomation h3 {
+    color: #667eea;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.experience ul {
+    margin-left: 20px;
+    margin-top: 15px;
+}
+
+.experience ul li {
+    color: #4a5568;
+    line-height: 1.8;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+.f1, .f2, .f3 {
+    margin-bottom: 25px;
+}
+
+.f1 h4, .f2 h4, .f3 h4 {
+    color: #2d3748;
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.f1 p, .f2 p, .f3 p {
+    color: #718096;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    padding-left: 15px;
+}
+
+@media (max-width: 768px) {
+    section {
+        grid-template-columns: 1fr;
+    }
+    
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+    
+    #prenom, #nom {
+        font-size: 2rem;
+    }
+    
+    .adresse {
+        border-right: none;
+        border-bottom: 3px solid #667eea;
+    }
+}
